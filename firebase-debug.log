@@ -1,0 +1,16 @@
+[debug] [2025-10-16T11:39:56.452Z] ----------------------------------------------------------------------
+[debug] [2025-10-16T11:39:56.454Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\nithi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2025-10-16T11:39:56.455Z] CLI Version:   14.20.0
+[debug] [2025-10-16T11:39:56.455Z] Platform:      win32
+[debug] [2025-10-16T11:39:56.455Z] Node Version:  v22.16.0
+[debug] [2025-10-16T11:39:56.455Z] Time:          Thu Oct 16 2025 17:09:56 GMT+0530 (India Standard Time)
+[debug] [2025-10-16T11:39:56.455Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-16T11:39:56.644Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-16T11:39:56.644Z] > authorizing via signed-in user (nithiishdanasekar@gmail.com)
+[debug] [2025-10-16T11:39:56.644Z] [iam] checking project finalcode-48285 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-10-16T11:39:56.645Z] Checked if tokens are valid: true, expires at: 1760616274226
+[debug] [2025-10-16T11:39:56.645Z] Checked if tokens are valid: true, expires at: 1760616274226
+[debug] [2025-10-16T11:39:56.646Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/finalcode-48285:testIamPermissions [none]
+[debug] [2025-10-16T11:39:56.646Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/finalcode-48285:testIamPermissions x-goog-quota-user=projects/finalcode-48285
+[debug] [2025-10-16T11:39:56.646Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/finalcode-48285:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
